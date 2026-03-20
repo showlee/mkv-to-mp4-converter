@@ -1,0 +1,16 @@
+{
+  "name": "mkv-to-mp4-converter",
+  "version": "0.1.0",
+  "description": "Convert MKV video files to MP4 using Subler on macOS. Supports batch conversion and auto-installation of Subler if missing.",
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "tools": ["subler", "osascript", "ffmpeg"],
+    "python": ["3.8+"]
+  },
+  "entry": {
+    "script": "scripts/convert.py",
+    "type": "python"
+  },
+  "platform": "macOS"
+}
